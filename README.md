@@ -1,4 +1,4 @@
-# Sept: Paper Replication & Novel Robust Imputation Suite
+# RO_GAIN Architecture
 ### Replikasi & Pengembangan GAIN (ICML 2018) & DMGAN (2025) untuk Penanganan Outlier + Missing Value Secara Simultan
 
 ---
