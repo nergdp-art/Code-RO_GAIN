@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, Results & Generated Artifacts
+data/
+results/
+scratch/
+*.npz
+*.csv
+*.png
+*.jpg
+*.pdf
+*.html
